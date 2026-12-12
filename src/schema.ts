@@ -4,9 +4,11 @@ export const CATEGORIES = [
   "norge",
   "usa",
   "internasjonalt",
+  "forsvar",
   "teknologi",
   "okonomi",
   "vitenskap",
+  "luftfart",
 ] as const;
 
 export type CategorySlug = (typeof CATEGORIES)[number];

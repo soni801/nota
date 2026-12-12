@@ -2,9 +2,11 @@ export const CATEGORY_LABELS = {
   norge: "Norge",
   usa: "USA",
   internasjonalt: "Internasjonalt og geopolitikk",
+  forsvar: "Forsvar og sikkerhet",
   teknologi: "Teknologi og AI",
   okonomi: "Økonomi",
   vitenskap: "Vitenskap",
+  luftfart: "Luftfart og reise",
 } as const;
 
 export const messages = {
