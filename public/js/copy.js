@@ -33,9 +33,11 @@ export const copy = {
     { slug: "norge", label: "Norge" },
     { slug: "usa", label: "USA" },
     { slug: "internasjonalt", label: "Internasjonalt og geopolitikk" },
+    { slug: "forsvar", label: "Forsvar og sikkerhet" },
     { slug: "teknologi", label: "Teknologi og AI" },
     { slug: "okonomi", label: "Økonomi" },
     { slug: "vitenskap", label: "Vitenskap" },
+    { slug: "luftfart", label: "Luftfart og reise" },
   ],
 };
 

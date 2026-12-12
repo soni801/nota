@@ -33,7 +33,7 @@ Without a valid token: `401`. In Cloudflare Pages: Settings → Environment vari
 | `title` | string | required |
 | `dek` | string | required, lede |
 | `summary` | string | required, paragraphs separated by `\\n\\n`, no HTML |
-| `category` | slug | `norge` \| `usa` \| `internasjonalt` \| `teknologi` \| `okonomi` \| `vitenskap` |
+| `category` | slug | `norge` \| `usa` \| `internasjonalt` \| `teknologi` \| `okonomi` \| `vitenskap` \| `forsvar` \| `luftfart` |
 | `date` | `YYYY-MM-DD` | optional, must match the edition date |
 | `id` | string | optional `[a-z0-9-]+`. Otherwise `{date}-{slugify(title)}` |
 | `implications` | string \| null | optional |
