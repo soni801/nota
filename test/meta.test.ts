@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { setup } from "./helpers";
 
 describe("GET /api/meta", () => {
-  it("returns the six categories", async () => {
+  it("returns every category", async () => {
     const { app, env } = setup();
     const res = await app.request("/api/meta", {}, env);
     expect(res.status).toBe(200);
@@ -11,9 +11,11 @@ describe("GET /api/meta", () => {
       "norge",
       "usa",
       "internasjonalt",
+      "forsvar",
       "teknologi",
       "okonomi",
       "vitenskap",
+      "luftfart",
     ]);
     expect(body.footerNote).toBeNull();
   });
